@@ -6,6 +6,27 @@ import mods.fluidintetweaker.event.CustomFluidInteractionEvent;
 
 CustomFluidInteractionEvent will be posted to Forge's EVENT_BUS when a fluid interaction is detected, and the output block will be placed after posting CustomFluidInteractionEvent since the placement is achieved by listening to CustomFluidInteractionEvent.
 
+**Available Getters**
+
+* IBlockState _liquidBlockStateBeforeInteraction_
+* ILiquidDefinition _liquidBeforeInteraction_
+* IWorld _world_
+* IBlockState _blockState_
+* IBlock _block_
+* IBlockPos _position_
+* int _x_
+* int _y_
+* int _z_
+* boolean _canceled_
+
+**Available Setters**
+
+* boolean _canceled_
+
+**Available Methods**
+
+* void cancel()
+
 # Example that prevents all fluid interactions
 
 ```
