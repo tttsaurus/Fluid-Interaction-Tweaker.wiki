@@ -19,3 +19,12 @@ events.register(function(event as CustomFluidInteractionEvent)
 }, EventPriority.highest(), true);
 // set the priority to the highest so it really cancels the event
 ```
+
+By the way, the listening method below without using zenutils is also available
+```
+events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
+{
+
+});
+```
+However, it's not capable of canceling the event successfully due to the priority reason
