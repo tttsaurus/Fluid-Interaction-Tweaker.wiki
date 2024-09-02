@@ -4,7 +4,7 @@ import mods.fluidintetweaker.FITweaker;
 
 # Available Methods
 
-## addRecipe
+## void addRecipe()
 
 (the most fundamental method in this mod)
 
@@ -23,7 +23,7 @@ import mods.fluidintetweaker.FITweaker;
 * _sth. Surrounding_ doesn't turn to an _outputBlock_ when interacting, except the fluid above & fluid below case.
 * if _isSource_ parameter is ignored in the function, that means it's automatically set to true & false.
 
-## removeAllRecipes
+## void removeAllRecipes()
 
 (it doesn't remove the vanilla lava & water interaction)
 
