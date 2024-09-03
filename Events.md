@@ -79,6 +79,4 @@ events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
         }
     }
 });
-
-});
 ```
