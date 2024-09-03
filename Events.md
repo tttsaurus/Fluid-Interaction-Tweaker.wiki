@@ -8,25 +8,25 @@ CustomFluidInteractionEvent will be posted to Forge's EVENT_BUS when a fluid int
 
 **Available Getters**
 
-* IBlockState _liquidBlockStateBeforeInteraction_
-* ILiquidDefinition _liquidBeforeInteraction_
-* String _liquidInteractionRecipe_
-* IWorld _world_
-* IBlockState _blockState_
-* IBlock _block_
-* IBlockPos _position_
-* int _x_
-* int _y_
-* int _z_
-* boolean _canceled_
+* `IBlockState liquidBlockStateBeforeInteraction`
+* `ILiquidDefinition liquidBeforeInteraction`
+* `String liquidInteractionRecipe`
+* `IWorld world`
+* `IBlockState blockState`
+* `IBlock block`
+* `IBlockPos position`
+* `int x`
+* `int y`
+* `int z`
+* `boolean canceled`
 
 **Available Setters**
 
-* boolean _canceled_
+* `boolean canceled`
 
 **Available Methods**
 
-* void cancel()
+* `void cancel()`
 
 # Example that prevents all fluid interactions
 
