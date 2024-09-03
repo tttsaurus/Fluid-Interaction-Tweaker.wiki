@@ -1,6 +1,6 @@
 Firstly
 
-import mods.fluidintetweaker.FITweaker;
+`import mods.fluidintetweaker.FITweaker;`
 
 # Available Methods
 
