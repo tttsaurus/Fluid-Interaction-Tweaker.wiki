@@ -4,9 +4,9 @@ import mods.fluidintetweaker.FITweaker;
 
 # Available Methods
 
-## List<String> addRecipe()
+## List\<String> addRecipe()
 
-The returned value List<String> contains the recipe keys you just added.
+The returned value List\<String> contains the recipe keys you just added.
 
 * addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, ILiquidStack _liquidSurrounding_, boolean _isSourceB_, IBlock _outputBlock_);
 * addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, ILiquidStack _liquidSurrounding_, IBlock _outputBlock_)
