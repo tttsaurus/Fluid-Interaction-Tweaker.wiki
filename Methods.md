@@ -4,9 +4,9 @@ import mods.fluidintetweaker.FITweaker;
 
 # Available Methods
 
-## void addRecipe()
+## List<String> addRecipe()
 
-(the most fundamental method in this mod)
+The returned value List<String> contains the recipe keys you just added.
 
 * addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, ILiquidStack _liquidSurrounding_, boolean _isSourceB_, IBlock _outputBlock_);
 * addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, ILiquidStack _liquidSurrounding_, IBlock _outputBlock_)
@@ -25,7 +25,7 @@ import mods.fluidintetweaker.FITweaker;
 
 ## void removeAllRecipes()
 
-(it doesn't remove the vanilla lava & water interaction)
+It doesn't remove the vanilla lava & water interaction.
 
 * removeAllRecipes()
 
