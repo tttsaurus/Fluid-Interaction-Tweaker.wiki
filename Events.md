@@ -58,19 +58,26 @@ In this case, flowing cobalt + water -> 70% stone & 30% cobalt ore.
 import mods.fluidintetweaker.FITweaker;
 import mods.fluidintetweaker.event.CustomFluidInteractionEvent;
 
-FITweaker.addRecipe(<liquid:cobalt>, false, <liquid:water>, <item:minecraft:stone>.asBlock());
+var recipes as [string] = FITweaker.addRecipe(<liquid:cobalt>, false, <liquid:water>, <item:minecraft:stone>.asBlock());
 FITweaker.addRecipe(<liquid:cobalt>, true, <liquid:water>, <item:minecraft:obsidian>.asBlock());
 
 events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 {
-    var p = event.world.random.nextFloat(0, 1);
-    // 30% chance to spawn a cobalt ore instead of the stone
-    if (p < 0.3f)
+    var thisRecipe = event.liquidInteractionRecipe;
+
+    for recipe in recipes
     {
-        if (event.block.definition.id == <item:minecraft:stone>.asBlock().definition.id)
+        if (recipe == thisRecipe)
         {
-            event.world.setBlockState(<item:tconstruct:ore>.asBlock().definition.defaultState, event.position);
+            // 30% chance to spawn a cobalt ore instead of the stone
+            var p = event.world.random.nextFloat(0, 1);
+            if (p <= 0.3f)
+            {
+                event.world.setBlockState(<blockstate:tconstruct:ore>, event.position);
+            }
         }
     }
+});
+
 });
 ```
