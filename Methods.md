@@ -4,29 +4,29 @@ import mods.fluidintetweaker.FITweaker;
 
 # Available Methods
 
-## List\<String> addRecipe()
+## `List\<String> addRecipe()`
 
-The returned value List\<String> contains the recipe keys you just added.
+The returned value `List\<String>`, which turns to a zs array in scripts, contains the recipe keys you just added.
 
-* addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, ILiquidStack _liquidSurrounding_, boolean _isSourceB_, IBlock _outputBlock_);
-* addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, ILiquidStack _liquidSurrounding_, IBlock _outputBlock_)
-* addRecipe(ILiquidStack _liquidInitiator_, ILiquidStack _liquidSurrounding_, IBlock _outputBlock_)
+* `addRecipe(ILiquidStack liquidInitiator, boolean isSourceA, ILiquidStack liquidSurrounding, boolean isSourceB, IBlock outputBlock);`
+* `addRecipe(ILiquidStack liquidInitiator, boolean isSourceA, ILiquidStack liquidSurrounding, IBlock outputBlock)`
+* `addRecipe(ILiquidStack liquidInitiator, ILiquidStack liquidSurrounding, IBlock outputBlock)`
 
-* addRecipe(ILiquidStack _liquidInitiator_, boolean _isSourceA_, IBlock _blockSurrounding_, IBlock _outputBlock_)
-* addRecipe(ILiquidStack _liquidInitiator_, IBlock _blockSurrounding_, IBlock _outputBlock_)
+* `addRecipe(ILiquidStack liquidInitiator, boolean isSourceA, IBlock blockSurrounding, IBlock outputBlock)`
+* `addRecipe(ILiquidStack liquidInitiator, IBlock blockSurrounding, IBlock outputBlock)`
 
 **For parameters**
 
-* _isSourceA_ determines whether _liquidInitiator_ is a fluid source.
-* _isSourceB_ determines whether _liquidSurrounding_ is a fluid source.
-* _sth. Initiator_ means that it always turns to an _outputBlock_ when interacting, except the fluid above & fluid below case. To be more specific, in a fluid above & fluid below case, it's always that fluid below turns to a block.
-* _sth. Surrounding_ doesn't turn to an _outputBlock_ when interacting, except the fluid above & fluid below case.
-* if _isSource_ parameter is ignored in the function, that means it's automatically set to true & false.
+* `isSourceA` determines whether `liquidInitiator` is a fluid source.
+* `isSourceB` determines whether `liquidSurrounding` is a fluid source.
+* `sth. Initiator` means that it always turns to an `outputBlock` when interacting, except the fluid above & fluid below case. To be more specific, in a fluid above & fluid below case, it's always that fluid below turns to a block.
+* `sth. Surrounding` doesn't turn to an `outputBlock` when interacting, except the fluid above & fluid below case.
+* if `isSource sth.` parameter is ignored in the function, that means it's automatically set to true & false.
 
-## void removeAllRecipes()
+## `void removeAllRecipes()`
 
 It doesn't remove the vanilla lava & water interaction.
 
-* removeAllRecipes()
+* `removeAllRecipes()`
 
 
