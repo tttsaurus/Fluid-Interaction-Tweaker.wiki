@@ -1,10 +1,10 @@
 Firstly
 
-import mods.fluidintetweaker.event.CustomFluidInteractionEvent;
+`import mods.fluidintetweaker.event.CustomFluidInteractionEvent;`
 
-# CustomFluidInteractionEvent
+# `CustomFluidInteractionEvent`
 
-CustomFluidInteractionEvent will be posted to Forge's EVENT_BUS when a fluid interaction is detected, and the output block will be placed after posting CustomFluidInteractionEvent since the placement is achieved by listening to CustomFluidInteractionEvent.
+`CustomFluidInteractionEvent` will be posted to Forge's `EVENT_BUS` when a fluid interaction is detected, and the output block will be placed after posting `CustomFluidInteractionEvent` since the placement is achieved by listening to `CustomFluidInteractionEvent`.
 
 **Available Getters**
 
@@ -43,7 +43,7 @@ events.register(function(event as CustomFluidInteractionEvent)
 // set the priority to the highest so it really cancels the event
 ```
 
-By the way, the listening method below without using zenutils is also available.
+By the way, the listening method below without using `zenutils` is also available.
 ```
 events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 {
