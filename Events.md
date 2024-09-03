@@ -2,7 +2,7 @@ Firstly
 
 `import mods.fluidintetweaker.event.CustomFluidInteractionEvent;`
 
-# `CustomFluidInteractionEvent`
+# Introducing `CustomFluidInteractionEvent`
 
 `CustomFluidInteractionEvent` will be posted to Forge's `EVENT_BUS` when a fluid interaction is detected, and the output block will be placed after posting `CustomFluidInteractionEvent` since the placement is achieved by listening to `CustomFluidInteractionEvent`.
 
