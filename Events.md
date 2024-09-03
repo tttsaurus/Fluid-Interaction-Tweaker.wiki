@@ -10,6 +10,7 @@ CustomFluidInteractionEvent will be posted to Forge's EVENT_BUS when a fluid int
 
 * IBlockState _liquidBlockStateBeforeInteraction_
 * ILiquidDefinition _liquidBeforeInteraction_
+* String _liquidInteractionRecipe_
 * IWorld _world_
 * IBlockState _blockState_
 * IBlock _block_
