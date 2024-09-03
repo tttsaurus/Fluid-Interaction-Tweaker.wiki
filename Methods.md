@@ -4,9 +4,9 @@ import mods.fluidintetweaker.FITweaker;
 
 # Available Methods
 
-## `List\<String> addRecipe()`
+## `List<String> addRecipe()`
 
-The returned value `List\<String>`, which turns to a zs array in scripts, contains the recipe keys you just added.
+The returned value `List<String>`, which turns to a zs array in scripts, contains the recipe keys you just added.
 
 * `addRecipe(ILiquidStack liquidInitiator, boolean isSourceA, ILiquidStack liquidSurrounding, boolean isSourceB, IBlock outputBlock);`
 * `addRecipe(ILiquidStack liquidInitiator, boolean isSourceA, ILiquidStack liquidSurrounding, IBlock outputBlock)`
