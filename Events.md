@@ -80,3 +80,28 @@ events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
     }
 });
 ```
+
+# Example that spawns end stone in the End
+
+In the Overworld, lava + water -> stone, but in the End, end stone instead. (example provided by penteractgaming from CurseForge)
+```
+import mods.fluidintetweaker.FITweaker;
+import mods.fluidintetweaker.event.CustomFluidInteractionEvent;
+
+var recipes as [string] = FITweaker.addRecipe(<liquid:lava>, false, <liquid:water>, <item:minecraft:stone>.asBlock());
+
+events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
+{
+    var thisRecipe = event.liquidInteractionRecipe;
+    
+    for recipe in recipes
+    {
+        if (recipe == thisRecipe)
+        {
+            val biome_name as string = event.world.getBiome(event.position).name;
+            if (biome_name == "The End")
+                event.world.setBlockState(<blockstate:minecraft:end_stone>, event.position);
+        }
+    }
+});
+```
