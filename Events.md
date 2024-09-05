@@ -8,7 +8,7 @@ Firstly
 
 **Available Getters**
 
-* `boolean isLiquidAboveAndBelowCase
+* `boolean isLiquidAboveAndBelowCase`
 * `IBlockState liquidBlockStateBeforeInteraction`
 * `ILiquidDefinition liquidBeforeInteraction`
 * `String liquidInteractionRecipeKey`
