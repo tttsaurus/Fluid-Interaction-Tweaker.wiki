@@ -84,7 +84,7 @@ events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 
 # Example that spawns end stone in the End
 
-In the Overworld, lava + water -> stone, but in the End, end stone instead. (example provided by penteractgaming from CurseForge)
+In the Overworld, lava + water -> stone, but end stone instead in the End. (example provided by penteractgaming from CurseForge)
 ```
 import mods.fluidintetweaker.FITweaker;
 import mods.fluidintetweaker.event.CustomFluidInteractionEvent;
