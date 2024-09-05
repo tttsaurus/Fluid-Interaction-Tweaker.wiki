@@ -8,9 +8,10 @@ Firstly
 
 **Available Getters**
 
+* `boolean isLiquidAboveAndBelowCase
 * `IBlockState liquidBlockStateBeforeInteraction`
 * `ILiquidDefinition liquidBeforeInteraction`
-* `String liquidInteractionRecipe`
+* `String liquidInteractionRecipeKey`
 * `IWorld world`
 * `IBlockState blockState`
 * `IBlock block`
@@ -64,7 +65,7 @@ FITweaker.addRecipe(<liquid:cobalt>, true, <liquid:water>, <item:minecraft:obsid
 
 events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 {
-    var thisRecipe = event.liquidInteractionRecipe;
+    var thisRecipe = event.liquidInteractionRecipeKey;
 
     for recipe in recipes
     {
@@ -92,7 +93,7 @@ var recipes as [string] = FITweaker.addRecipe(<liquid:lava>, false, <liquid:wate
 
 events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 {
-    var thisRecipe = event.liquidInteractionRecipe;
+    var thisRecipe = event.liquidInteractionRecipeKey;
     
     for recipe in recipes
     {
