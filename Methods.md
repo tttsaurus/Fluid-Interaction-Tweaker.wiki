@@ -42,6 +42,8 @@ The returned value `List<String>`, which turns to a zs array in scripts, contain
 * `extraInfoLocalizationKey` determines the extra info displayed in the jei recipe.
 * `output` which is an alternative to `outputBlock` supports complicated outputs with conditions.
 
+***
+
 ### `ComplexOutputBuilder outputBuilder()`
 
 It returns the builder for `ComplexOutput`. Here are some methods from `ComplexOutputBuilder`.
@@ -49,6 +51,8 @@ It returns the builder for `ComplexOutput`. Here are some methods from `ComplexO
 
 * `ComplexOutputBuilder addEvent(InteractionEvent event)`
 * `ComplexOutput done()`
+
+***
 
 ### `InteractionEventBuilder eventBuilder()`
 
@@ -66,6 +70,8 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 
 * `ByChance(float probability)`
 * `IsInitiatorAbove()`
+
+***
 
 ### `void removeAllRecipes()`
 
@@ -96,6 +102,8 @@ The returned value `List<String>`, which turns to a zs array in scripts, contain
 * `sth. Surrounding` doesn't turn into an `outputBlock` when interacting, except the fluid above & fluid below case.
 * if `isSource sth.` parameter is ignored in the function, that means it's automatically set to true & false.
 * `extraInfoLocalizationKey` determines the extra info displayed in the jei recipe.
+
+***
 
 ### `void removeAllRecipes()`
 
