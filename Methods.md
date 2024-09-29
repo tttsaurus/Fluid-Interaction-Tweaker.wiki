@@ -56,7 +56,7 @@ It returns the builder for `ComplexOutput`. Here are some methods from `ComplexO
 
 ### `InteractionEventBuilder eventBuilder()`
 
-It returns the builder for `InteractionEvent`. Here are some methods from `InteractionEventBuilder`.
+It returns the builder for `InteractionEvent`. Here are some methods from `InteractionEventBuilder`. Call `done()` when finished adding conditions to get a `InteractionEvent`.
 
 **Only call one from the `create`... methods**
 
@@ -65,6 +65,7 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `InteractionEventBuilder createSpawnEntityEvent(String id)`
 * `InteractionEventBuilder createSpawnEntityItemEvent(String id, int itemMeta, int itemAmount)`
 * `addCondition(String className, Object[] params)`
+* `InteractionEvent done()`
 
 **Available condition constructors**
 
