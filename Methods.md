@@ -47,7 +47,7 @@ The returned value `List<String>`, which turns to a zs array in scripts, contain
 ### `ComplexOutputBuilder outputBuilder()`
 
 It returns the builder for `ComplexOutput`. Here are some methods from `ComplexOutputBuilder`.
-`ComplexOutput` is composed of several `InteractionEvent`. Call `done()` when finished adding `InteractionEvent`s to get a `ComplexOutput`.
+`ComplexOutput` is composed of several `InteractionEvent`s. Call `done()` when finished adding `InteractionEvent`s to get a `ComplexOutput`.
 
 * `ComplexOutputBuilder addEvent(InteractionEvent event)`
 * `ComplexOutput done()`
