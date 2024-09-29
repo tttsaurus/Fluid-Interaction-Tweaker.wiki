@@ -2,7 +2,9 @@ Firstly
 
 `import mods.fluidintetweaker.event.CustomFluidInteractionEvent;`
 
-# Introducing `CustomFluidInteractionEvent`
+# For v1.3.x
+
+## Introducing `CustomFluidInteractionEvent`
 
 `CustomFluidInteractionEvent` will be posted to Forge's `EVENT_BUS` when a fluid interaction is detected, and the output block will be placed after posting `CustomFluidInteractionEvent` since the placement is achieved by listening to `CustomFluidInteractionEvent`.
 
@@ -29,7 +31,7 @@ Firstly
 
 * `void cancel()`
 
-# Example that prevents all fluid interactions
+## Example that prevents all fluid interactions
 
 ```
 import mods.fluidintetweaker.event.CustomFluidInteractionEvent;
@@ -53,7 +55,7 @@ events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 ```
 However, it's not capable of canceling the event successfully due to the priority reason.
 
-# Example that spawns variant block by chance
+## Example that spawns variant block by chance
 
 In this case, flowing cobalt + water -> 70% stone & 30% cobalt ore.
 ```
@@ -82,7 +84,7 @@ events.onCustomFluidInteraction(function(event as CustomFluidInteractionEvent)
 });
 ```
 
-# Example that spawns end stone in the End
+## Example that spawns end stone in the End
 
 In the Overworld, lava + water -> stone, but end stone instead in the End. (example provided by penteractgaming from CurseForge)
 ```
