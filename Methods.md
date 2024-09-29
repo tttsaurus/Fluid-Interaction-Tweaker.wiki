@@ -2,9 +2,11 @@ Firstly
 
 `import mods.fluidintetweaker.FITweaker;`
 
-# Available Methods
+# For v1.3.x
 
-## `List<String> addRecipe()`
+## Available Methods
+
+### `List<String> addRecipe()`
 
 The returned value `List<String>`, which turns to a zs array in scripts, contains the recipe keys you just added.
 
@@ -24,10 +26,9 @@ The returned value `List<String>`, which turns to a zs array in scripts, contain
 * if `isSource sth.` parameter is ignored in the function, that means it's automatically set to true & false.
 * `extraInfoLocalizationKey` determines the extra info displayed in the jei recipe.
 
-## `void removeAllRecipes()`
+### `void removeAllRecipes()`
 
 It doesn't remove the vanilla lava & water interaction.
 
 * `removeAllRecipes()`
-
 
