@@ -58,7 +58,7 @@ It returns the builder for `ComplexOutput`. Here are some methods from `ComplexO
 
 It returns the builder for `InteractionEvent`. Here are some methods from `InteractionEventBuilder`. Call `done()` when finished adding conditions to get a `InteractionEvent`.
 
-**Only call one from the `create`... methods**
+**Only call one from the `create...` methods**
 
 * `InteractionEventBuilder createSetBlockEvent(IBlockState blockState)`
 * `InteractionEventBuilder createExplosionEvent(float strength, boolean damagesTerrain)`
