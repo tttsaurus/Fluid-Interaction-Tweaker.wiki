@@ -72,14 +72,6 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `ByChance(float probability)`
 * `IsInitiatorAbove()`
 
-***
-
-### `void removeAllRecipes()`
-
-It doesn't remove the vanilla lava & water interaction and other jei compat interactions.
-
-* `removeAllRecipes()`
-
 # For v1.3.x
 
 ## Available Methods
