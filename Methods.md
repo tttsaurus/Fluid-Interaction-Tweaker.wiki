@@ -1,10 +1,10 @@
-Firstly
-
-`import mods.fluidintetweaker.FITweaker;`
+Related packages:
+- `mods.fluidintetweaker.FITweaker`
+- `mods.fluidintetweaker.FBTweaker`
 
 # For v1.4.x
 
-## Available Methods
+## Methods From `FITweaker`
 
 ### `List<String> addRecipe()`
 
@@ -64,6 +64,8 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `InteractionEventBuilder createExplosionEvent(float strength, boolean damagesTerrain)`
 * `InteractionEventBuilder createSpawnEntityEvent(String id)`
 * `InteractionEventBuilder createSpawnEntityItemEvent(String id, int itemMeta, int itemAmount)`
+* `InteractionEventBuilder createSetFluidEvent(ILiquidStack liquidStack)`
+* `InteractionEventBuilder createSetFluidEvent(ILiquidStack liquidStack, boolean isSpreadingUpward)`
 * `addCondition(String className, Object[] params)`
 * `InteractionEvent done()`
 
@@ -71,6 +73,7 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 
 * `ByChance(float probability)`
 * `IsInitiatorAbove()`
+* `FluidLevel(int fluidIndex, int level)` Notice: `fluidIndex` can only be `0` or `1` which refers to `initiator` or `surrounding`
 
 # For v1.3.x
 
