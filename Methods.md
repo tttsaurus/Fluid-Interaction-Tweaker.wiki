@@ -8,7 +8,7 @@ Related packages:
 
 ### `List<String> addRecipe()`
 
-The returned value `List<String>`, which turns to a zs array in scripts, contains the recipe keys you just added.
+The returned value `List<String>`, contains the recipe keys you just added.
 
 **Simple Block Output**
 
