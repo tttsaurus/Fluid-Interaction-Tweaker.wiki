@@ -180,7 +180,6 @@ FITweaker.addRecipe(<liquid:redstone>, <liquid:ender>,
 FBTweaker.autoAddJEIRecipe(false);
 FBTweaker.addRecipe(<liquid:water>,
                     FBTweaker.outputBuilder()
-                    .addEvent(FBTweaker.eventBuilder().createTeleportEvent(5, 5).addCondition("ByChance", [0.1f]).done())
                     .addEvent(FBTweaker.eventBuilder().createBreakSurroundingEvent(<ore:plankWood>).addCondition("ByChance", [0.2f]).done())
                     .addEvent(FBTweaker.eventBuilder().createEntityConversionEvent("minecraft:zombie", "minecraft:pig").addCondition("ByChance", [0.3f]).done())
                     .done());
