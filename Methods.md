@@ -159,6 +159,36 @@ You can use this function to add jei-only recipes.
 
 ***
 
+## Example Script
+
+```
+import mods.fluidintetweaker.FITweaker;
+import mods.fluidintetweaker.FBTweaker;
+
+FITweaker.addJEIRecipeWrapper(<blockstate:minecraft:stone>, <liquid:hot_spring_water>, 2,
+                    FITweaker.outputBuilder()
+                    .addEvent(FITweaker.eventBuilder().createSpawnEntityItemEvent(<item:minecraft:diamond_ore>, 1).done())
+                    .addEvent(FITweaker.eventBuilder().createSpawnEntityEvent("minecraft:zombie").addCondition("IsInitiatorAbove", []).addCondition("ByChance", [0.5f]).done())
+                    .addEvent(FITweaker.eventBuilder().createExplosionEvent(1.0f, true).addCondition("FluidLevel", [1, 1]).done())
+                    .done());
+
+FITweaker.addRecipe(<liquid:redstone>, <liquid:ender>, 
+                    FITweaker.outputBuilder()
+                    .addEvent(FITweaker.eventBuilder().createSetFluidEvent(<liquid:ender>, true).done())
+                    .done());
+
+FBTweaker.autoAddJEIRecipe(false);
+FBTweaker.addRecipe(<liquid:water>,
+                    FBTweaker.outputBuilder()
+                    .addEvent(FBTweaker.eventBuilder().createTeleportEvent(5, 5).addCondition("ByChance", [0.1f]).done())
+                    .addEvent(FBTweaker.eventBuilder().createBreakSurroundingEvent(<ore:plankWood>).addCondition("ByChance", [0.2f]).done())
+                    .addEvent(FBTweaker.eventBuilder().createEntityConversionEvent("minecraft:zombie", "minecraft:pig").addCondition("ByChance", [0.3f]).done())
+                    .done());
+FBTweaker.autoAddJEIRecipe(true);
+```
+
+***
+
 # For v1.3.x
 
 ## Methods From `FITweaker`
