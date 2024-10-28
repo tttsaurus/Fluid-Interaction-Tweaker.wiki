@@ -6,7 +6,7 @@ Related packages:
 
 ## Methods From `FITweaker`
 
-### `List<String> addRecipe()`
+### `List<String> addRecipe(...)`
 
 The returned value `List<String>`, contains the recipe keys you just added.
 
@@ -66,7 +66,7 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `InteractionEventBuilder createSpawnEntityItemEvent(IItemStack itemStack, int amount)`
 * `InteractionEventBuilder createSetFluidEvent(ILiquidStack liquidStack)`
 * `InteractionEventBuilder createSetFluidEvent(ILiquidStack liquidStack, boolean isSpreadingUpward)`
-* `addCondition(String className, Object[] params)`
+* `InteractionEventBuilder addCondition(String className, Object[] params)`
 * `InteractionEvent done()`
 
 **Available condition constructors**
@@ -75,11 +75,20 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `IsInitiatorAbove()`
 * `FluidLevel(int fluidIndex, int level)` Notice: `fluidIndex` can only be `0` or `1` which refers to `initiator` or `surrounding`
 
-# For v1.3.x
-
-## Available Methods
+## Methods From `FBTweaker`
 
 ### `List<String> addRecipe()`
+
+The returned value `List<String>`, contains the recipe keys you just added.
+
+* `addRecipe(ILiquidStack liquid, boolean isSource, ComplexOutput complexOutput)`
+* `addRecipe(ILiquidStack liquid, ComplexOutput complexOutput)`
+
+# For v1.3.x
+
+## Methods From `FITweaker`
+
+### `List<String> addRecipe(...)`
 
 The returned value `List<String>`, which turns to a zs array in scripts, contains the recipe keys you just added.
 
