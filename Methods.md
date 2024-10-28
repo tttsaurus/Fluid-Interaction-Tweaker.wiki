@@ -96,7 +96,7 @@ You can use this function to add jei-only recipes.
 **For parameters**
 
 * most of them are explained before
-* `fluidState sth.` can only be `0` or `1` or `2` where `0` stands for `flowing`, `1` stands for `source`, and `2` stands for `any` 
+* `fluidState sth.` can only be `0` or `1` or `2` where `0` stands for `source`, `1` stands for `flowing`, and `2` stands for `any` 
 
 ***
 
