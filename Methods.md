@@ -63,7 +63,7 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `InteractionEventBuilder createSetBlockEvent(IBlockState blockState)`
 * `InteractionEventBuilder createExplosionEvent(float strength, boolean damagesTerrain)`
 * `InteractionEventBuilder createSpawnEntityEvent(String id)`
-* `InteractionEventBuilder createSpawnEntityItemEvent(String id, int itemMeta, int itemAmount)`
+* `InteractionEventBuilder createSpawnEntityItemEvent(IItemStack itemStack, int amount)`
 * `InteractionEventBuilder createSetFluidEvent(ILiquidStack liquidStack)`
 * `InteractionEventBuilder createSetFluidEvent(ILiquidStack liquidStack, boolean isSpreadingUpward)`
 * `addCondition(String className, Object[] params)`
