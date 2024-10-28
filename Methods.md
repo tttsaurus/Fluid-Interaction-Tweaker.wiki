@@ -79,6 +79,27 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 
 ***
 
+### `void autoAddJEIRecipe(boolean flag)`
+
+It's on by default but you can turn it off so your recipes will not be displayed on jei then.
+
+***
+
+### `void addJEIRecipeWrapper(...)`
+
+You can use this function to add jei-only recipes.
+
+* `addJEIRecipeWrapper(ILiquidStack liquidInitiator, int fluidStateA, ILiquidStack liquidSurrounding, int fluidStateB, ComplexOutput output, @Optional String extraInfoLocalizationKey)`
+* `addJEIRecipeWrapper(ILiquidStack liquidInitiator, int fluidStateA, IBlockState blockSurrounding, ComplexOutput output, @Optional String extraInfoLocalizationKey)`
+* `addJEIRecipeWrapper(IBlockState blockInitiator, ILiquidStack liquidSurrounding, int fluidStateB, ComplexOutput output, @Optional String extraInfoLocalizationKey)`
+
+**For parameters**
+
+* most of them are explained before
+* `fluidState sth.` can only be `0` or `1` or `2` where `0` stands for `flowing`, `1` stands for `source`, and `2` stands for `any` 
+
+***
+
 ## Methods From `FBTweaker`
 
 ### `List<String> addRecipe(...)`
@@ -121,6 +142,20 @@ It returns the builder for `BehaviorEvent`. Here are some methods from `Behavior
 **Available condition constructors**
 
 * `ByChance(float probability)`
+
+***
+
+### `void autoAddJEIRecipe(boolean flag)`
+
+It's on by default but you can turn it off so your recipes will not be displayed on jei then.
+
+***
+
+### `void addJEIRecipeWrapper(...)`
+
+You can use this function to add jei-only recipes.
+
+* addJEIRecipeWrapper(ILiquidStack liquid, int fluidState, ComplexOutput complexOutput)
 
 ***
 
