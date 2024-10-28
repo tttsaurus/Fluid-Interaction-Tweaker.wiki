@@ -94,9 +94,33 @@ Specifically, `ComplexOutput` in this section refers to `com.tttsaurus.fluidinte
 
 ### `ComplexOutputBuilder outputBuilder()`
 
+It returns the builder for `ComplexOutput`. Here are some methods from `ComplexOutputBuilder`.
+`ComplexOutput` is composed of several `BehaviorEvent`s. Call `done()` when finished adding `BehaviorEvent`s to get a `ComplexOutput`.
+
+* `ComplexOutputBuilder addEvent(BehaviorEvent event)`
+* `ComplexOutput done()`
+
 ***
 
 ### `BehaviorEventBuilder eventBuilder()`
+
+It returns the builder for `BehaviorEvent`. Here are some methods from `BehaviorEventBuilder`. Call `done()` when finished adding conditions to get a `BehaviorEvent`.
+
+**Only call one of the `create...` methods to create**
+
+* `BehaviorEventBuilder createPotionEffectEvent(String id, int duration, int amplifier)`
+* `BehaviorEventBuilder createEntityConversionEvent(String idFrom, String idTo)`
+* `BehaviorEventBuilder createExtinguishFireEvent()`
+* `BehaviorEventBuilder createSetFireEvent()`
+* `BehaviorEventBuilder createSetSnowEvent()`
+* `BehaviorEventBuilder createTeleportEvent(int xRange, int yRange)`
+* `BehaviorEventBuilder createBreakSurroundingEvent(IIngredient ingredient)`
+* `BehaviorEventBuilder addCondition(String className, Object[] params)`
+* `BehaviorEvent done()`
+
+**Available condition constructors**
+
+* `ByChance(float probability)`
 
 ***
 
