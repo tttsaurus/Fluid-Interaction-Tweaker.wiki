@@ -32,6 +32,8 @@ The returned value `List<String>`, contains the recipe keys you just added.
 * `addRecipe(IBlockState blockInitiator, ILiquidStack liquidSurrounding, boolean isSourceB, ComplexOutput output, @Optional String extraInfoLocalizationKey)`
 * `addRecipe(IBlockState blockInitiator, ILiquidStack liquidSurrounding, ComplexOutput output, @Optional String extraInfoLocalizationKey)`
 
+Specifically, `ComplexOutput` in this section refers to `com.tttsaurus.fluidintetweaker.common.api.interaction.ComplexOutput`.
+
 **For parameters**
 
 * `isSourceA` determines whether `liquidInitiator` is a fluid source.
@@ -75,14 +77,28 @@ It returns the builder for `InteractionEvent`. Here are some methods from `Inter
 * `IsInitiatorAbove()`
 * `FluidLevel(int fluidIndex, int level)` Notice: `fluidIndex` can only be `0` or `1` which refers to `initiator` or `surrounding`
 
+***
+
 ## Methods From `FBTweaker`
 
-### `List<String> addRecipe()`
+### `List<String> addRecipe(...)`
 
 The returned value `List<String>`, contains the recipe keys you just added.
 
 * `addRecipe(ILiquidStack liquid, boolean isSource, ComplexOutput complexOutput)`
 * `addRecipe(ILiquidStack liquid, ComplexOutput complexOutput)`
+
+Specifically, `ComplexOutput` in this section refers to `com.tttsaurus.fluidintetweaker.common.api.behavior.ComplexOutput`.
+
+***
+
+### `ComplexOutputBuilder outputBuilder()`
+
+***
+
+### `BehaviorEventBuilder eventBuilder()`
+
+***
 
 # For v1.3.x
 
