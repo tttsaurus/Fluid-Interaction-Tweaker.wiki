@@ -27,5 +27,9 @@
 <ul>
 
 <li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#methods-from-fitweaker-1">FITweaker</a></h3></li>
+<ul>
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#liststring-addrecipe-2"><code>addRecipe</code></a></li>
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-removeallrecipes"><code>removeAllRecipes</code></a></li>
+</ul>
 
 </ul>
