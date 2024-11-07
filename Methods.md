@@ -161,7 +161,7 @@ You can use this function to add jei-only recipes.
 
 ## Example Script
 
-```
+```zenscript
 import mods.fluidintetweaker.FITweaker;
 import mods.fluidintetweaker.FBTweaker;
 
