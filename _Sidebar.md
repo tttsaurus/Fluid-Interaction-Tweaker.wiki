@@ -7,7 +7,6 @@
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#complexoutputbuilder-outputbuilder"><code>outputBuilder</code></a></li>
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#interactioneventbuilder-eventbuilder"><code>eventBuilder</code></a></li>
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-autoaddjeirecipeboolean-flag"><code>autoAddJEIRecipe</code></a></li>
-<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-autoaddjeirecipeboolean-flag"><code>autoAddJEIRecipe</code></a></li>
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-addjeirecipewrapper"><code>addJEIRecipeWrapper</code></a></li>
 </ul>
 
