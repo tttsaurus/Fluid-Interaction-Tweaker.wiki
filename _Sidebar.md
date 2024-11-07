@@ -11,7 +11,11 @@
 </ul>
 
 <li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#methods-from-fbtweaker">FBTweaker</a></h3></li>
-
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#liststring-addrecipe-1"><code>addRecipe</code></a></li>
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#complexoutputbuilder-outputbuilder-1"><code>outputBuilder</code></a></li>
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#behavioreventbuilder-eventbuilder"><code>eventBuilder</code></a></li>
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-autoaddjeirecipeboolean-flag-1"><code>autoAddJEIRecipe</code></a></li>
+<li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-addjeirecipewrapper-1"><code>addJEIRecipeWrapper</code></a></li>
 </ul>
 
 
