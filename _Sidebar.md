@@ -1,3 +1,12 @@
+<h2>Fluid-Interaction-Tweaker-1.5.x</h2>
+<ul>
+
+<li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#changes">Changes</a></h3></li>
+<li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#additions">Additions</a></h3></li>
+<li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#example-script">Example Script</a></h3></li>
+
+</ul>
+
 <h2>Fluid-Interaction-Tweaker-1.4.x</h2>
 <ul>
 
@@ -19,7 +28,8 @@
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-addjeirecipewrapper-1"><code>addJEIRecipeWrapper</code></a></li>
 </ul>
 
-<li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#example-script">Example Script</a></h3></li>
+<li><h3><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#example-script-1">Example Script</a></h3></li>
+
 </ul>
 
 
