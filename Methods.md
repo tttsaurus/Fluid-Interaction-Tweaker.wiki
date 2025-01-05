@@ -2,6 +2,56 @@ Related packages:
 - `mods.fluidintetweaker.FITweaker`
 - `mods.fluidintetweaker.FBTweaker`
 
+# For v1.5.x
+
+The API stabilizes and there are only some minor changes and additions compared to **v1.4.x**.
+
+## Changes
+
+- All occurrence of the method arguments, `ComplexOutput` (both `ComplexOutput` from `interaction` & `behavior`), `InteractionEvent`, and `BehaviorEvent`, are replaced with the zen classes, `ComplexOutputBuilder` specifically `mods.fluidintetweaker.interaction.ComplexOutputBuilder` & `mods.fluidintetweaker.behavior.ComplexOutputBuilder`, `InteractionEventBuilder`, and `BehaviorEventBuilder`.<br>Moreover, the method `done()` is removed.<br><br>As a result, simply<br>replace all `FITweaker.outputBuilder() ... .done()` with `FITweaker.outputBuilder() ...`<br>replace all `FITweaker.eventBuilder() ... .done()` with `FITweaker.eventBuilder() ...`
+
+- `BehaviorEventBuilder.createEntityConversionEvent(String idFrom, String idTo)` is replaced with `BehaviorEventBuilder.createEntityConversionEvent(IEntityDefinition entityDefinitionFrom, IEntityDefinition entityDefinitionTo)`.<br><br>As a result, simply<br>replace all `FITweaker.eventBuilder().createEntityConversionEvent("modid1:name1", "modid2:name2")` with `FITweaker.eventBuilder().createEntityConversionEvent(<entity:modid1:name1>, <entity:modid2:name2>)`
+
+- `BehaviorEventBuilder.addCondition(String className, Object[] params)` and `InteractionEventBuilder.addCondition(String className, Object[] params)` are replaced with `[Whatever Builder It Is].addCondition(Condition condition, Object[] params)`. You might want to know that `Condition` refers to `mods.fluidintetweaker.interaction.Condition` or `mods.fluidintetweaker.behavior.Condition`.<br><br>As a result, simply<br>replace all `.addCondition("whatever", [...])` with `.addCondition(Condition.whatever, [...])`
+
+***
+
+## Additions
+
+- Added `InteractionEventBuilder.setSound(String sound)`
+- Added `InteractionEventBuilder.setParticle(String particle)`
+- Added `mods.fluidintetweaker.interaction.Condition.biome`; Constructor is `Biome(String biomeName)`
+- Replaced `InteractionEventBuilder.createExplosionEvent(float strength, boolean damagesTerrain)` with `InteractionEventBuilder.createExplosionEvent(float strength, boolean damagesTerrain, boolean hasParticles)`
+
+For v1.5.1
+
+- Added `mods.fluidintetweaker.interaction.Condition.dimension`; Constructor is `Dimension(int dimID)`
+
+***
+
+## Example Script
+
+```zenscript
+import mods.fluidintetweaker.FITweaker;
+import mods.fluidintetweaker.interaction.Condition;
+
+FITweaker.addRecipe(<liquid:lava>, <liquid:cobalt>,
+    FITweaker.outputBuilder().
+        addEvent(FITweaker.eventBuilder().createSetBlockEvent(<blockstate:minecraft:diamond_block>)
+            .setSound("block.chest.close")
+            .setParticle("explode")
+            .addCondition(Condition.biome, ["minecraft:beaches"])));
+
+FITweaker.addRecipe(<blockstate:taiga:karmesine_ore>, <liquid:glass>, 
+    FITweaker.outputBuilder()
+        .addEvent(FITweaker.eventBuilder().createSpawnEntityItemEvent(<item:contenttweaker:karmesine_crystal_shard>, 1)
+            .setParticle("explode"))
+        .addEvent(FITweaker.eventBuilder().createSetBlockEvent(<item:minecraft:stone>.asBlock().definition.getStateFromMeta(5))
+            .addCondition(Condition.byChance, [0.2f])));
+```
+
+***
+
 # For v1.4.x
 
 ## Methods From `FITweaker`
