@@ -28,6 +28,7 @@
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#void-addjeirecipewrapper-1"><code>addJEIRecipeWrapper</code></a></li>
 </ul>
 
+<br>
 <li><a href="https://github.com/tttsaurus/Fluid-Interaction-Tweaker/wiki/Methods#example-script-1">Example Script</a></li>
 
 </ul>
